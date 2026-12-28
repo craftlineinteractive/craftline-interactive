@@ -366,6 +366,14 @@ const diceDoku = {
       paragraphs: [
         'The Game, including its name, logo, code, levels, art, sounds and text, belongs to us or our licensors and is protected by law. Some fonts, sounds and other parts are used under third-party licenses, listed in Settings > Credits. Those licenses apply to those parts.',
       ],
+      subsections: [
+        {
+          title: 'Music credit',
+          paragraphs: [
+            '"Beauty Night" and "Chill Together" by SunixMuz (https://www.youtube.com/@SunixMuz), licensed under Creative Commons Attribution 4.0, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The tracks may have been shortened, looped or converted for the Game.',
+          ],
+        },
+      ],
     },
     {
       title: 'Feedback',
