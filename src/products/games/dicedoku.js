@@ -401,7 +401,7 @@ const diceDoku = {
     {
       title: 'Law and disputes',
       paragraphs: [
-        'Please write to craftlineinteractive@gmail.com first, so we can try to solve the problem together. These Terms follow the laws of [GOVERNING LAW], and the courts of [COURT LOCATION] handle disputes.',
+        'Please write to craftlineinteractive@gmail.com first, so we can try to solve the problem together. These Terms follow the laws of India, and the courts having jurisdiction in Ahmedabad, Gujarat, India, handle disputes.',
         'If you are a consumer, you keep the protection of the mandatory laws of the country where you live, and you may be able to bring a case in your local courts.',
       ],
     },
