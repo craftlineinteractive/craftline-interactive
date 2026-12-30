@@ -30,7 +30,7 @@ export default function ProductDetailsPage({ expectedKind }) {
       <section className="bg-[#efede5]">
         <div className="mx-auto grid max-w-6xl gap-5 px-5 py-14 md:grid-cols-2 md:gap-16 md:px-8 md:py-20">
           <div><span className="font-mono text-[10px] uppercase tracking-[.15em] text-[#77736b]">The little idea</span><h2 className="mt-4 max-w-lg font-sans text-4xl font-medium leading-tight tracking-[-.07em] md:text-5xl">{product.name} is all about <em className="text-[#ef7058]">{product.category.toLowerCase()}.</em></h2></div>
-          <div className="space-y-4 text-sm leading-7 text-[#6d6962]"><p>{product.description}</p>{product.status === 'Demo concept' && <p>This is a portfolio concept created for the Craftline Interactive website. It is not currently available to download. Product details and platform information are illustrative.</p>}</div>
+          <div className="space-y-4 text-sm leading-7 text-[#6d6962]"><p>{product.description}</p>{product.status === 'Demo concept' && <p>This is a portfolio concept created for the Craftline Interactive website. It is not currently available to download. Product details and platform information are illustrative.</p>}{product.status === 'Unpublished' && <p>This app is not currently published or available to download.</p>}</div>
         </div>
       </section>
 
