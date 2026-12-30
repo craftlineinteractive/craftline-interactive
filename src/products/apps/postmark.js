@@ -80,7 +80,7 @@ const postmark = {
       title: 'Permissions',
       items: [
         'Camera: to take a photo for a stamp. The app never records sound.',
-        'Photos: to show your photos so that you can pick one. You can allow all photos, only some, or none. Without this permission you can still choose a photo with your phone’s own picker. The app copies only the photos you choose.',
+        'Photos: on Android 13 and newer, POSTMARK does not ask for access to your photos. You choose a photo in your phone\'s own photo picker, and the app receives only that photo. On Android 12 and older, the app asks for access so that it can show your photos for you to choose from. You can refuse and still use your phone\'s own picker.',
         'Storage (older Android versions only): to read your photos and save stamps to your gallery.',
         'Internet: for Google Drive backup and Google Play purchases.',
       ],
